@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "username": "Abenovv",
-  "updatedDate": "2026-12-08",
+  "updatedDate": "2026-12-09",
   "user": {
     "login": "Abenovv",
     "name": "Yerkebulan Abenov",
-    "public_repos": 22,
+    "public_repos": 23,
     "followers": 3,
     "following": 7,
     "public_gists": 0,
@@ -16,7 +16,7 @@
   "languages": {
     "TypeScript": 1159612,
     "C#": 420374,
-    "JavaScript": 285651,
+    "JavaScript": 287403,
     "HTML": 261251,
     "CSS": 204119,
     "Java": 18492,
@@ -237,14 +237,23 @@
         "HTML": 60280,
         "CSS": 23456
       }
+    },
+    {
+      "name": "Web_Technology_2_Practice_task_2",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "languages": {
+        "JavaScript": 1752
+      }
     }
   ],
   "calendar": {
-    "total": 954,
-    "activeDays": 94
+    "total": 956,
+    "activeDays": 95
   },
   "contributions": {
-    "totalContributions": 954,
+    "totalContributions": 956,
     "days": [
       {
         "date": "2025-12-09",
@@ -1704,7 +1713,7 @@
       },
       {
         "date": "2026-12-08",
-        "count": 0
+        "count": 2
       }
     ]
   },
