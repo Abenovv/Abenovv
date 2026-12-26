@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "username": "Abenovv",
-  "updatedDate": "2026-12-25",
+  "updatedDate": "2026-12-26",
   "user": {
     "login": "Abenovv",
     "name": "Yerkebulan Abenov",
@@ -255,10 +255,6 @@
   "contributions": {
     "totalContributions": 965,
     "days": [
-      {
-        "date": "2025-12-26",
-        "count": 0
-      },
       {
         "date": "2025-12-27",
         "count": 0
@@ -1713,6 +1709,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ]
