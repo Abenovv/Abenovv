@@ -249,11 +249,11 @@
     }
   ],
   "calendar": {
-    "total": 965,
-    "activeDays": 99
+    "total": 967,
+    "activeDays": 100
   },
   "contributions": {
-    "totalContributions": 965,
+    "totalContributions": 967,
     "days": [
       {
         "date": "2025-12-27",
@@ -1713,7 +1713,7 @@
       },
       {
         "date": "2026-12-26",
-        "count": 0
+        "count": 2
       }
     ]
   },
