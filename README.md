@@ -10,7 +10,7 @@
 
 <h2>Activity</h2>
 <picture><source media="(max-width: 600px)" srcset="assets/showcase/metrics-mobile.svg?v=caaf554fbe22" /><img src="assets/showcase/metrics.svg?v=0ba9353f91ad" alt="23 public repositories; 969 public contributions in the past year; 101 active days" width="100%" /></picture>
-<p><a href="assets/contribution-static.svg?v=1af208e4c8b9" title="View without animation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contribution-static.svg?v=1af208e4c8b9" /><img src="assets/contribution-route.svg?v=e26354c73322" alt="My GitHub contributions over the past year, animated in blue" width="100%" /></picture></a></p>
+<p><a href="assets/contribution-static.svg?v=3225cca90bba" title="View without animation"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contribution-static.svg?v=3225cca90bba" /><img src="assets/contribution-route.svg?v=1ab88f804690" alt="My GitHub contributions over the past year, animated in blue" width="100%" /></picture></a></p>
 
 <details>
 <summary><strong>Education and community</strong></summary>
